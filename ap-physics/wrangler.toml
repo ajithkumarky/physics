@@ -1,0 +1,6 @@
+name = "ap-physics"
+pages_build_output_dir = "./build"
+
+[[kv_namespaces]]
+binding = "LOGIN_COUNTER"
+id = "a4165b5714a349e3a48c11711bbf6568"
